@@ -40,4 +40,4 @@ Once you've setup your viewmodel with the required object, you can setup the htm
         </tbody>
     </table>
 
-This is the minimal plumbing you need to start the plugin and render your data. Of course this is not much of usable table! Take a look to the other attributes and components to enrich your table with the functionalities you need. Just use what you need!
+This is the minimal plumbing you need to start the plugin and render your data. Of course this is not much of usable table! Take a look to the other attributes and components to enrich your table with the available functionalities. Just use what you need!
