@@ -19,7 +19,7 @@ We initialise the table by using the `au-datatable` attribute. This attribute ne
 
 Once you've setup your viewmodel with the required object, you can setup the html table. Add the `au-datatable` attribute to your html table and bind the `request` and the callback to it.
 
-    <table class="table table-bordered table-striped mb-0" au-datatable="on-init.bind: fetch; request.bind: request;">
+    <table class="table table-bordered table-striped" au-datatable="on-init.bind: fetch; request.bind: request;">
         <thead>
             <tr>
                 <th></th>
