@@ -28,4 +28,7 @@ If you are working with <code>jspm</code> and <code>typescript</code> you'll hav
         "au-datatable": ["jspm_packages/npm/au-datatable@{version}"]
     }
 
+Done, installed! [Start with the base component](https://github.com/dtaalbers/au-datatable/wiki/Datatable)!
+
+
 
