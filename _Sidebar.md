@@ -1,7 +1,7 @@
 * [[Introduction|Home]]
 * [[Installation|Installation]]
 * Attributes
-    * [[Main Datatable Component|Datatable]]
+    * [[The datatable|Datatable]]
     * [[Footer information|Info]]
 * Components
     * [[Header Filtering|Filter]]
