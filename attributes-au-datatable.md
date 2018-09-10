@@ -1,0 +1,1 @@
+attributes/au-datatable
