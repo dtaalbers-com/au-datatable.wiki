@@ -3,7 +3,7 @@
 * Attributes
     * [[Main Datatable Component|Datatable]]
     * [[Footer information|Info]]
-* Components Topics
+* Components
     * [[Header Filtering|Filter]]
     * [[Changing pages| Pagination]]
     * [[Decide the page sizes|Pagesize]]
