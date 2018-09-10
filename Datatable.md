@@ -1,1 +1,43 @@
-attributes/au-datatable
+We initialise the table by using the `au-datatable` attribute. This attribute needs two objects. A `request` and a `callback` that fetches the table data based on the parameters provided by the plugin. In my example that is the `fetch` function. Make sure you give the `callback` the context of the view model. As you can see the view model doesn't require more.
+
+    export class App {
+
+        private request: IAuDatatableRequest = {};
+
+        constructor(
+            private userService: UserService
+        ) { }
+
+        private fetch = async (request: IAuDatatableRequest): Promise<IAuDatatableResponse> => {
+            const response = await this.userService.search(request);
+            return {
+                data: response.data,
+                totalRecords: response.total
+            } as IAuDatatableResponse;
+        }
+    }
+
+Once you've setup your viewmodel with the required object, you can setup the html table. Add the `au-datatable` attribute to your html table and bind the `request` and the callback to it.
+
+    <table class="table table-bordered table-striped mb-0" au-datatable="on-init.bind: fetch; request.bind: request;">
+        <thead>
+            <tr>
+                <th></th>
+                <th>Fullname</th>
+                <th>Age</th>
+                <th>Username</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr repeat.for="item of request.data">
+                <td><img src="${ item.thumbnail }"></td>
+                <td>${ item.name }</td>
+                <td>${ item.age }</td>
+                <td>${ item.username }</td>
+                <td>${ item.email }</td>
+            </tr>
+        </tbody>
+    </table>
+
+This is the minimal plumbing you need to start the plugin and render your data. Of course this is not much of usable table! Take a look to the other attributes and components to enrich your table with the functionalities you need. Just use what you need!
