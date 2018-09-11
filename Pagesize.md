@@ -10,7 +10,7 @@ You can throttle the speed at which the event is triggered after the user has en
 ```
 <div class="header">
     <div class="row">
-        <div class="col-122">
+        <div class="col-12">
             <au-datatable-search 
                debounce="300" 
                placeholder="Search.." 
