@@ -54,7 +54,8 @@ export class App {
         <tr as-element="au-datatable-filter" 
             on-filter.bind="fetch" 
             btn-classes="btn btn-default filter-button" 
-            filters.bind="filters" columns.bind="[1,2,3,4]" 
+            filters.bind="filters" 
+            columns.bind="[1,2,3,4]" 
             request.bind="request">
         </tr>
     </thead>
