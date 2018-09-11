@@ -31,7 +31,7 @@ Like every other `au` components, it needs the callback function to control the 
 <div class="footer">
     <div class="row">
         <div class="col-12">
-            <au-datatable-pagination class="float-right" 
+            <au-datatable-pagination
                 on-next-page.bind="fetch" 
                 on-previous-page.bind="fetch" 
                 on-page-change.bind="fetch" 
