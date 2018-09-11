@@ -11,7 +11,10 @@ You can decide what page sizes to show in the dropdown by binding an array of nu
 <div class="header">
     <div class="row">
         <div class="col-122">
-            <au-datatable-pagesize page-sizes.bind="[25,50,100]" on-page-size-change.bind="fetch" request.bind="request">
+            <au-datatable-pagesize 
+                page-sizes.bind="[25,50,100]" 
+                on-page-size-change.bind="fetch" 
+                request.bind="request">
             </au-datatable-pagesize>
         </div>
     </div>
