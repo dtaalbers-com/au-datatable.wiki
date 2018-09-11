@@ -1,7 +1,7 @@
 The search components add a single point of filtering for the table. You can place it anywhere on the page.
 
 **Request**<br>
-Like every other `au` components, it needs the callback function to control the table data when a event is fired. The components has only one events where you can bind your callback too.
+Like every other `au` component, it needs the callback function to control the table data when a event is fired. The components has only one events where you can bind your callback too.
 
 * `on-search-change` This one is fired when a search query is entered in the input (key-up event).
 
