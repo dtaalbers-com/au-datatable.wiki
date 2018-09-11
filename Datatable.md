@@ -1,8 +1,8 @@
 We initialise the table by using the `au-datatable` attribute. This attribute needs two objects. A `request` and a `callback` that fetches the table data based on the parameters provided by the plugin. In my example that is the `fetch` function. Note: make sure you give the `callback` the context of the view model. 
 
-The callback function should expect a parameter of type `IAuDatatableRequest`. This parameter will contain all the data you need to properly fetch your data. `Skip`, `Take`, `SearchQuery`, `filters` etc. 
+The `callback` function should expect a parameter of type `IAuDatatableRequest`. This parameter will contain all the data you need to properly fetch your data. `Skip`, `Take`, `SearchQuery`, `filters` etc. 
 
-The callback expects a response of type `Promise<IAuDatatableResponse>`. It will use the response data to fill the table and other components/attributes with data. 
+The `callback` should return a response of type `Promise<IAuDatatableResponse>`. It will use the response data to fill the table and other components/attributes with the fetched data. 
 
  As you can see the view model doesn't require more.
 
@@ -23,7 +23,7 @@ The callback expects a response of type `Promise<IAuDatatableResponse>`. It will
         }
     }
 
-Once you've setup your viewmodel with the required object, you can setup the html table. Add the `au-datatable` attribute to your html table and bind the `request` and the callback to it.
+Once you've setup your viewmodel with the required objects, you can setup the html table. Add the `au-datatable` attribute to your html table and bind the `request` and the `callback` to it.
 
     <table class="table table-bordered table-striped" au-datatable="on-init.bind: fetch; request.bind: request;">
         <thead>
