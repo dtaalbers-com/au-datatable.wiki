@@ -25,7 +25,7 @@ The `callback` should return a response of type `Promise<IAuDatatableResponse>`.
 
 Once you've setup your viewmodel with the required objects, you can setup the html table. Add the `au-datatable` attribute to your html table and bind the `request` and the `callback` to it.
 
-    <table class="table table-bordered table-striped" au-datatable="on-init.bind: fetch; request.bind: request;">
+    <table au-datatable="on-init.bind: fetch; request.bind: request;">
         <thead>
             <tr>
                 <th></th>
