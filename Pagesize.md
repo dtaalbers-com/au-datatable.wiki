@@ -1,23 +1,21 @@
-The search components add a single point of filtering for the table. You can place it anywhere on the page.
+The pagesize component `au-datatable-pagesize` lets you change the page size of the table. You can place it anywhere on the page.
 
 **Request**<br>
-Like every other `au` component, it needs the callback function to control the table data when a event is fired. The components has only one events where you can bind your callback too.
+Like every other `au` components, it needs the callback function to control the table data when a event is fired. The components has only one events where you can bind your callback too.
 
-* `on-search-change` This one is fired when a search query is entered in the input (key-up event).
+* `on-page-size-change` This one is fired when a different page size is selected.
 
-You can throttle the speed at which the event is triggered after the user has entered a character by adding the `debounce` option the component.
+You can decide what page sizes to show in the dropdown by binding an array of numbers to the `page-sizes` property of the component, like this `page-sizes.bind="[25,50,100]"`. The initial pagesize will be the first number in the array you provide.
 
 ```
 <div class="header">
     <div class="row">
-        <div class="col-12">
-            <au-datatable-search 
-               debounce="300" 
-               placeholder="Search.." 
-               input-class="form-control" 
-               on-search-change.bind="fetch" 
-               request.bind="request">
-            </au-datatable-search>
+        <div class="col-122">
+            <au-datatable-pagesize 
+                page-sizes.bind="[25,50,100]" 
+                on-page-size-change.bind="fetch" 
+                request.bind="request">
+            </au-datatable-pagesize>
         </div>
     </div>
 </div>
