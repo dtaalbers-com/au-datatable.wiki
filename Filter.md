@@ -9,7 +9,7 @@ When a value is entered and a filter is selected it will trigger a filter event.
 The view model needs to have an object available of type `IAuDatatableFilter[]`. The `IAuDatatableFilter` has two requirements. The `description` is shown above in the filter row. `applyToColumns`, this will tell the `au-datatable-filter` component which column to apply the that current filter on. Note that this uses a zero based index.
 
 **Request**<br>
-Of course, like all the other components it needs a request callback method. Which will be fired when a filter and a filter value is selected.
+Of course, like all the other components it needs a request callback method. Which will be fired when a filter and a filter value is selected. The filter and value will be provided in the callback via the callback parameter.
 
 ```
 export class App {
