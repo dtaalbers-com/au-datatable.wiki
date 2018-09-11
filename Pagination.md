@@ -7,6 +7,8 @@ Like every other `au` components, it needs the callback function to control the 
 * `on-previous-page` This one is fired when the next (&laquo;) button is pressed.
 * `on-page-change` This one is fired when the any of the numeric buttons is pressed.
 
+The callback functions on these events will get the correct `skip` and `take` values proved by the callback parameters. This way you can make paged request to the server or to a local array of data.
+
 ```
 <table au-datatable="on-init.bind: fetch; request.bind: request;">
     <thead>
