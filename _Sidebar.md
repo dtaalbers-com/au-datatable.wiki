@@ -9,3 +9,7 @@
     * [[Decide the page sizes|Pagesize]]
     * [[Searching through data|Searching]]
     * [[Sorting through data|Sorting]]
+* Models
+    * [[IAuDatatableRequest]]
+    * [[IAuDatatableResponse]]
+    * [[IAuDatatableFilter]]
