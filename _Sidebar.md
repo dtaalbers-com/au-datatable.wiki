@@ -8,7 +8,7 @@
     * [[Changing pages| Pagination]]
     * [[Decide the page sizes|Pagesize]]
     * [[Searching through data|Searching]]
-    * [[Sorting through data|Sorting]]
+    * [[Sorting the data|Sorting]]
 * Models
     * [[IAuDatatableRequest]]
     * [[IAuDatatableResponse]]
